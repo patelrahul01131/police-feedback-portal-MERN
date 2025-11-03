@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.upper_divs{
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.upper_inner_div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 10px 0px;
+    margin: 0px 5px;
+    border: 2px solid black;
+}
+.upper_inner_div>p{
+    font-size: 1.1rem;
+}
